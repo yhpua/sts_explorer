@@ -10,7 +10,7 @@ An interactive calculator for visualizing and interpreting **one-minute sit-to-s
 
 ### Publication
 
-Ng, L. W. C., Chu, J. H. I., Abdul, K. E., Foong, J. W., Tony, S., Soh, C., Wong, L. T., Kayambu, G., Haron, M. J. B., Yang, M. X., Ong, S. X., Alauddin, S. A. B. S., Tan, S. H., Chew, H. B. M. R., Toh, E. Y. L., Yeoh, S. A., Ng, D. P., & Pua, Y. H. One-Minute Sit-to-Stand Performance Across Body Mass Index: Conditional Percentiles From a Multicentre Study [Manuscript under review].
+📄 Ng, L. W. C., Chu, J. H. I., Abdul, K. E., Foong, J. W., Tony, S., Soh, C., Wong, L. T., Kayambu, G., Haron, M. J. B., Yang, M. X., Ong, S. X., Alauddin, S. A. B. S., Tan, S. H., Chew, H. B. M. R., Toh, E. Y. L., Yeoh, S. A., Ng, D. P., & Pua, Y. H. One-Minute Sit-to-Stand Performance Across Body Mass Index: Conditional Percentiles From a Multicentre Study [Manuscript under review].
 
 ### Feedback
 
